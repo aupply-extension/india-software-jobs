@@ -1,9 +1,20 @@
 {
   "market": "IN",
   "source": "https://www.aupply.com/jobs/india",
-  "snapshot_at": "2026-12-02T11:49:15.831+00:00",
-  "count": 206,
+  "snapshot_at": "2026-12-02T12:58:52.917+00:00",
+  "count": 207,
   "jobs": [
+    {
+      "company": "UiPath",
+      "title": "Principal Software Engineer",
+      "location": "Bangalore - Engineering",
+      "work_mode": "onsite",
+      "experience": "12+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T12:05:43.371+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/uipath/7328e756-d4ca-4177-9457-1a8e6da47d68"
+    },
     {
       "company": "Experian",
       "title": "Senior Big Data Engineer",
@@ -12,7 +23,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-02T11:36:43.555+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Experian/744000164776076"
     },
     {
@@ -23,7 +34,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-02T11:27:40.399+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164776278"
     },
     {
@@ -34,7 +45,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-02T09:42:24.569+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Experian/744000164753980"
     },
     {
@@ -45,7 +56,7 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-02T09:16:31+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496"
     },
     {
@@ -56,7 +67,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-02T08:30:14.71+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000164737894"
     },
     {
@@ -67,7 +78,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-02T08:29:42.318+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000164739880"
     },
     {
@@ -78,7 +89,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-02T06:47:02.528+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164729109"
     },
     {
@@ -89,7 +100,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-02T06:37:43+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607"
     },
     {
@@ -100,7 +111,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-02T06:04:31.833+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164726049"
     },
     {
@@ -122,7 +133,7 @@
       "experience": "4+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-02T01:15:45.364+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/oneapp/8da505c0-2d47-4168-9431-d46cbb596af8"
     },
     {
@@ -133,7 +144,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-02T01:04:46.738+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164671256"
     },
     {
@@ -155,7 +166,7 @@
       "experience": "2+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-01T16:17:30+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323"
     },
     {
@@ -168,17 +179,6 @@
       "posted_at": "2026-12-01T13:00:00+00:00",
       "last_verified_at": "2026-12-01T15:03:01.977+00:00",
       "apply_url": "https://job-boards.greenhouse.io/capco/jobs/8432528"
-    },
-    {
-      "company": "Entrata",
-      "title": "Software Engineer - (PHP, Node.js & React)",
-      "location": "Pune Division",
-      "work_mode": "hybrid",
-      "experience": "2+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T12:00:00+00:00",
-      "last_verified_at": "2026-12-02T10:28:47.834315+00:00",
-      "apply_url": "https://jobs.lever.co/entrata/7e3697a5-4ed7-4f19-a73c-ee3637adee91"
     },
     {
       "company": "VISCO Information Technology Services Private Limited",
@@ -342,8 +342,19 @@
       "experience": "Freshers / 0 yrs",
       "new_grad": false,
       "posted_at": "2026-10-27T04:51:48.592+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000157958339"
+    },
+    {
+      "company": "Entrata",
+      "title": "Software Engineer - (PHP, Node.js & React)",
+      "location": "Pune Division",
+      "work_mode": "hybrid",
+      "experience": "2+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T12:00:00+00:00",
+      "last_verified_at": "2026-12-02T10:28:47.834315+00:00",
+      "apply_url": "https://jobs.lever.co/entrata/7e3697a5-4ed7-4f19-a73c-ee3637adee91"
     },
     {
       "company": "ServiceNow",
@@ -353,7 +364,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-01T11:05:50.609+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000164530265"
     },
     {
@@ -397,7 +408,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-01T07:30:44.081+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164490819"
     },
     {
@@ -408,7 +419,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-01T06:27:06.095+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164479548"
     },
     {
@@ -419,7 +430,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-01T06:27:01.243+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164478943"
     },
     {
@@ -430,7 +441,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-01T06:21:44.735+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000164477719"
     },
     {
@@ -441,7 +452,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-01T05:45:50.833+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000164468970"
     },
     {
@@ -452,7 +463,7 @@
       "experience": "3+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-01T05:22:12+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5298643007"
     },
     {
@@ -463,7 +474,7 @@
       "experience": "10+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-01T03:57:11+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5298619007"
     },
     {
@@ -562,7 +573,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-30T17:27:16.468+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Experian/744000164364395"
     },
     {
@@ -595,7 +606,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-30T14:45:06.972+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/allica-bank/d7fb8271-326a-48cc-9485-08d512d13dc4"
     },
     {
@@ -628,7 +639,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-30T11:20:20.14+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000164276889"
     },
     {
@@ -661,7 +672,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-30T06:09:26.881+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164228209"
     },
     {
@@ -672,7 +683,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-30T05:57:04+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5395056008"
     },
     {
@@ -705,7 +716,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-30T04:54:44.236+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164224179"
     },
     {
@@ -716,7 +727,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-30T04:34:24.353+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164222939"
     },
     {
@@ -738,7 +749,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-30T03:46:17.54+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164220669"
     },
     {
@@ -815,7 +826,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-29T02:28:32.921+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164164169"
     },
     {
@@ -837,7 +848,7 @@
       "experience": "4+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-27T11:50:56.816+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.lever.co/meesho/1d628f96-a365-441f-967d-11e647d2f587"
     },
     {
@@ -848,7 +859,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-27T11:32:45.198+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164016448"
     },
     {
@@ -892,7 +903,7 @@
       "experience": "8+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-27T09:45:14+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/commvault/jobs/5484909008"
     },
     {
@@ -903,7 +914,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-27T09:01:06.818+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000163989839"
     },
     {
@@ -914,7 +925,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-27T08:57:59.008+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163989388"
     },
     {
@@ -925,7 +936,7 @@
       "experience": "15+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-27T08:53:40.256+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/snowflake/a7e02b19-d103-4ebe-9346-4f7be0b89949"
     },
     {
@@ -936,7 +947,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-27T06:56:51.963+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000163970139"
     },
     {
@@ -947,7 +958,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-27T05:58:52.81+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163964568"
     },
     {
@@ -958,7 +969,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-27T05:28:25.362+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163963348"
     },
     {
@@ -969,7 +980,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-27T05:25:20.382+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163963208"
     },
     {
@@ -980,7 +991,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-27T05:22:10.367+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163963058"
     },
     {
@@ -1013,7 +1024,7 @@
       "experience": "10+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-26T13:10:49+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://www.mongodb.com/careers/job?gh_jid=8304154"
     },
     {
@@ -1035,7 +1046,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-26T11:54:00.426+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163859849"
     },
     {
@@ -1046,7 +1057,7 @@
       "experience": "3+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-26T09:55:26+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8418847"
     },
     {
@@ -1057,7 +1068,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-26T09:30:15.079+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163835209"
     },
     {
@@ -1068,7 +1079,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-26T09:07:37.256+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Wise/744000163830805"
     },
     {
@@ -1090,7 +1101,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-26T07:06:23+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://www.rubrik.com/company/careers/departments/job.8405566?gh_jid=8405566"
     },
     {
@@ -1112,7 +1123,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-26T06:26:16.357+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Freshworks/744000163810609"
     },
     {
@@ -1123,7 +1134,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-26T05:03:36+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8216874003"
     },
     {
@@ -1134,7 +1145,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-26T04:10:47.942+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163804138"
     },
     {
@@ -1299,7 +1310,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-25T18:12:21.393+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163742067"
     },
     {
@@ -1310,7 +1321,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-25T14:30:05.613+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163699108"
     },
     {
@@ -1321,7 +1332,7 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-25T11:25:44.855+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/coderabbit/2ac28238-d1e4-423c-82ae-03dc826bee40"
     },
     {
@@ -1332,7 +1343,7 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-25T11:01:32+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5271551007"
     },
     {
@@ -1354,7 +1365,7 @@
       "experience": "3+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-25T10:52:49+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5271549007"
     },
     {
@@ -1365,7 +1376,7 @@
       "experience": "2+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-25T10:47:54+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5271559007"
     },
     {
@@ -1398,7 +1409,7 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-25T08:54:07+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://boards.greenhouse.io/6sense/jobs/8403278?gh_jid=8403278"
     },
     {
@@ -1409,7 +1420,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-25T08:29:34.24+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163626819"
     },
     {
@@ -1420,7 +1431,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-25T07:50:15.324+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Grab/744000163621319"
     },
     {
@@ -1431,8 +1442,19 @@
       "experience": "8+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-25T06:37:05+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071"
+    },
+    {
+      "company": "IN01 NVIDIA Graphics Bengaluru",
+      "title": "System Software Engineer",
+      "location": "India, Bengaluru, India",
+      "work_mode": "onsite",
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-11-25T00:00:00+00:00",
+      "last_verified_at": "2026-12-02T12:55:59.333016+00:00",
+      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/System-Software-Engineer_JR2030549"
     },
     {
       "company": "Omnissa",
@@ -1508,7 +1530,7 @@
       "experience": "6+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-24T21:59:39.893+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/handshake/c57961b2-fdfa-4537-84b0-6416c42de9e4"
     },
     {
@@ -1519,7 +1541,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-24T10:37:15.262+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163427033"
     },
     {
@@ -1530,7 +1552,7 @@
       "experience": "3+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-24T10:02:15.198+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/atlys/b890cae8-aed2-4c4c-be41-53843662f947"
     },
     {
@@ -1541,7 +1563,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-24T09:23:39.743+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163412486"
     },
     {
@@ -1552,7 +1574,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-24T09:12:22.975+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Experian/744000163410651"
     },
     {
@@ -1563,7 +1585,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-24T06:42:18.87+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000163389369"
     },
     {
@@ -1574,7 +1596,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-24T06:41:29.058+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000163388824"
     },
     {
@@ -1585,7 +1607,7 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-24T05:58:17+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8255907?gh_jid=8255907"
     },
     {
@@ -1596,7 +1618,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-24T05:17:08.803+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163383689"
     },
     {
@@ -1607,7 +1629,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-24T05:15:50.522+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163383529"
     },
     {
@@ -1618,19 +1640,8 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-24T04:58:29.151+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.lever.co/mindtickle/2f32712f-bc84-4485-b2fb-99e167f54e21"
-    },
-    {
-      "company": "UiPath",
-      "title": "Principal Software Engineer",
-      "location": "Bangalore - Engineering",
-      "work_mode": "onsite",
-      "experience": "12+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-11-24T03:32:39.453+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
-      "apply_url": "https://jobs.ashbyhq.com/uipath/7328e756-d4ca-4177-9457-1a8e6da47d68"
     },
     {
       "company": "Neural Concept",
@@ -1684,7 +1695,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-23T17:23:38.736+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000163286129"
     },
     {
@@ -1695,7 +1706,7 @@
       "experience": "3+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-23T16:37:52+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/doordashindia/jobs/8411698"
     },
     {
@@ -1706,7 +1717,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-23T12:34:36.618+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/snowflake/1af751fb-d53e-43b0-a3bc-6fcc4004cafb"
     },
     {
@@ -1717,7 +1728,7 @@
       "experience": "7+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-23T12:31:08+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://boards.greenhouse.io/6sense/jobs/8258411?gh_jid=8258411"
     },
     {
@@ -1739,7 +1750,7 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-23T07:46:26+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://www.highradius.com/about/careers-list?gh_jid=8200225003"
     },
     {
@@ -1750,7 +1761,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-23T06:52:12.027+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000163146999"
     },
     {
@@ -1761,7 +1772,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-23T06:03:19.685+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000163143149"
     },
     {
@@ -1772,7 +1783,7 @@
       "experience": "10+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-23T04:21:03+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/7791343003?gh_jid=7791343003"
     },
     {
@@ -1783,7 +1794,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-23T03:50:57.891+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000163136529"
     },
     {
@@ -1838,7 +1849,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-22T10:57:13+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/7791303003?gh_jid=7791303003"
     },
     {
@@ -1849,7 +1860,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-22T08:05:04.622+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Grab/744000163090489"
     },
     {
@@ -1860,7 +1871,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-22T07:42:12.831+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000163090339"
     },
     {
@@ -1871,7 +1882,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-21T07:21:57.462+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000162953819"
     },
     {
@@ -1882,7 +1893,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-21T05:29:58.996+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/uipath/07b159b6-9a6a-4103-9527-cc0d7349ddc8"
     },
     {
@@ -1893,7 +1904,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-20T17:41:45.004+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000162790659"
     },
     {
@@ -1904,7 +1915,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-20T13:02:04.952+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000162728999"
     },
     {
@@ -1915,7 +1926,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-20T09:09:00.475+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000162683609"
     },
     {
@@ -1926,7 +1937,7 @@
       "experience": "8+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-20T08:30:31+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8401671"
     },
     {
@@ -1937,7 +1948,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-20T06:00:11.762+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/abundant/8ad7444f-5d60-4fc6-9b77-626acb7ff804"
     },
     {
@@ -1948,7 +1959,7 @@
       "experience": "6+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-20T05:19:25.426+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/220080d1-c844-42e6-a762-9f3453289ac1"
     },
     {
@@ -1959,7 +1970,7 @@
       "experience": "4+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-20T04:47:27+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443"
     },
     {
@@ -2036,7 +2047,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-19T16:30:03.69+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/netgear/48f7aeea-be89-4f62-a8ed-191558fa2512"
     },
     {
@@ -2047,7 +2058,7 @@
       "experience": "6+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-19T09:30:12.977+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.ashbyhq.com/Tekion/fc8b32fd-7fa6-4a41-a7b8-85bcae2624bd"
     },
     {
@@ -2058,7 +2069,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-19T07:27:33+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5297755007"
     },
     {
@@ -2069,7 +2080,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-19T07:12:06.409+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000162448029"
     },
     {
@@ -2080,7 +2091,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-19T07:09:09.209+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000162447609"
     },
     {
@@ -2091,7 +2102,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-19T06:49:57.59+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000162445549"
     },
     {
@@ -2102,7 +2113,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-11-19T06:04:42+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://www.samsara.com/company/careers/roles/8393354?gh_jid=8393354"
     },
     {
@@ -2113,7 +2124,7 @@
       "experience": "12+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-19T03:56:49+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8358102?gh_jid=8358102"
     },
     {
@@ -2124,7 +2135,7 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-19T02:18:17+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/deepintent/jobs/6265124004"
     },
     {
@@ -2135,7 +2146,7 @@
       "experience": "4+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-19T02:18:05+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/deepintent/jobs/6263851004"
     },
     {
@@ -2146,7 +2157,7 @@
       "experience": "3+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-19T02:17:43+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://job-boards.greenhouse.io/deepintent/jobs/6265171004"
     },
     {
@@ -2190,19 +2201,8 @@
       "experience": "4+ yrs",
       "new_grad": false,
       "posted_at": "2026-11-18T15:07:40+00:00",
-      "last_verified_at": "2026-12-02T11:49:15.831+00:00",
+      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
       "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8398448?gh_jid=8398448"
-    },
-    {
-      "company": "Candidate Experience Site - Lateral",
-      "title": "Global Banking & Markets - Software Engineer - Systematic Market Making - Analyst/ Associate - Bengaluru",
-      "location": "Bengaluru, Karnataka, India",
-      "work_mode": "onsite",
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-11-18T12:00:54+00:00",
-      "last_verified_at": "2026-11-26T14:41:47.883245+00:00",
-      "apply_url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/185273"
     },
     {
       "company": "IBM",
@@ -2269,6 +2269,17 @@
       "posted_at": null,
       "last_verified_at": "2026-11-27T05:49:29.362226+00:00",
       "apply_url": "https://eabw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31496"
+    },
+    {
+      "company": "Goldman Sachs",
+      "title": "Global Banking & Markets - Software Engineer - Systematic Market Making - Analyst/ Associate - Bengaluru",
+      "location": "Bengaluru, Karnataka, India",
+      "work_mode": "onsite",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": null,
+      "last_verified_at": "2026-11-26T14:41:26.389937+00:00",
+      "apply_url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/185273"
     }
   ]
 }
