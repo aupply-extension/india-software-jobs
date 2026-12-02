@@ -4,20 +4,20 @@
 
 Daily verified full-time software openings in India with direct employer application links. Powered by [Aupply](https://www.aupply.com) and synced from the same live feed behind [Aupply Jobs](https://www.aupply.com/jobs/india/software-jobs-for-freshers).
 
-> **Snapshot as of Dec 2, 5:19 PM IST** | **15** fresher roles | **16** verified postings in the last 24 hours | **Star this repo** to bookmark daily updates
+> **Snapshot as of Dec 2, 6:28 PM IST** | **15** fresher roles | **16** verified postings in the last 24 hours | **Star this repo** to bookmark daily updates
 
 ### Browse, Match, or Auto-fill Faster
 
 - **Full filterable list (no sign-in):** [Software Jobs for Freshers in India](https://www.aupply.com/jobs/india/software-jobs-for-freshers)
 - **Rank jobs against your resume:** [Aupply Jobs Resume Match](https://www.aupply.com/jobs)
 - **Skip repetitive ATS forms:** [Aupply Auto-fill](https://www.aupply.com/autofill) fills Workday, Greenhouse, Lever, Ashby, and company career forms from your profile while you review and submit
-- **Other market:** [US Software Engineer Jobs on GitHub](https://github.com/aupply-extension/us-software-engineer-jobs)
+- **Other lists:** [US Software Engineer Jobs](https://github.com/aupply-extension/us-software-engineer-jobs) · [2026-2027 Tech Internships](https://github.com/aupply-extension/summer-2027-tech-internships)
 
 ## Quick Navigation
 
 - [Freshers (Full-Time Software Roles) (15)](#freshers-full-time-software-roles)
 - [Posted in the Last 24 Hours (16)](#posted-in-the-last-24-hours)
-- [Other Recent Software Openings (Last 14 Days) (191)](#other-recent-software-openings-last-14-days)
+- [Other Recent Software Openings (Last 14 Days) (192)](#other-recent-software-openings-last-14-days)
 - [For Student Clubs, Placement Cells & Developers](#for-student-clubs-placement-cells--developers)
 - [How to Contribute or Report a Closed Job](#how-to-contribute-or-report-a-closed-job)
 
@@ -52,45 +52,46 @@ Daily verified full-time software openings in India with direct employer applica
 
 | Company | Role | Location | Mode | Level | Age | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Experian** | Senior Big Data Engineer | Hyderabad, India | On-site | All levels | 🆕 0h | [Apply](https://jobs.smartrecruiters.com/Experian/744000164776076) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Bosch** | 2026/03: HW Developer (PS-DC Projects) | bengaluru, India | On-site | All levels | 🆕 0h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164776278) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Experian** | Software Development Engineer for Test | Hyderabad, India | On-site | All levels | 🆕 2h | [Apply](https://jobs.smartrecruiters.com/Experian/744000164753980) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Okta** | Staff Software Engineer | Bengaluru, India | - | 5+ yrs | 🆕 2h | [Apply](https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Eurofins** | .Net Fullstack Developer | Bengaluru, KA, India | Hybrid | All levels | 🆕 3h | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164737894) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Eurofins** | Software Engineer | Bengaluru, KA, India | Hybrid | All levels | 🆕 3h | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164739880) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Bosch** | Senior Hyper Automation (RPA, AI, ML) Developer/Engineer | bangalore, India | On-site | All levels | 🆕 5h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164729109) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Cloudflare** | Network Engineer | Bengaluru, India | On-site | All levels | 🆕 5h | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Bosch** | Senior Mechanical Design Engineer - Steering Systems | coimbatore, India | On-site | All levels | 🆕 5h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164726049) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Ciena** | AI Engineer-Cyber Security Transformation | Greater Kolkata Area | Hybrid | 5+ yrs | 🆕 6h | [Apply](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **OneApp** | Security and Threat Operations Engineer | Bangalore (Hybrid) | Hybrid | 4+ yrs | 🆕 10h | [Apply](https://jobs.ashbyhq.com/oneapp/8da505c0-2d47-4168-9431-d46cbb596af8) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Bosch** | Senior Storage Engineer (NetApp Specialist) | bangalore, India | On-site | All levels | 🆕 10h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164671256) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **JPMC** | Security Engineer II | Bengaluru, Karnataka, India | - | 2+ yrs | 🆕 18h | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813175) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Okta** | Manager, Site Reliability Engineer | Bengaluru | - | 2+ yrs | 🆕 19h | [Apply](https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Capco** | Full Stack Engineer | Pune City | Hybrid | All levels | 🆕 22h | [Apply](https://job-boards.greenhouse.io/capco/jobs/8432528) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Entrata** | Software Engineer - (PHP, Node.js & React) | Pune Division | Hybrid | 2+ yrs | 🆕 23h | [Apply](https://jobs.lever.co/entrata/7e3697a5-4ed7-4f19-a73c-ee3637adee91) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **UiPath** | Principal Software Engineer | Bangalore - Engineering | On-site | 12+ yrs | 🆕 0h | [Apply](https://jobs.ashbyhq.com/uipath/7328e756-d4ca-4177-9457-1a8e6da47d68) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Experian** | Senior Big Data Engineer | Hyderabad, India | On-site | All levels | 🆕 1h | [Apply](https://jobs.smartrecruiters.com/Experian/744000164776076) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Bosch** | 2026/03: HW Developer (PS-DC Projects) | bengaluru, India | On-site | All levels | 🆕 1h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164776278) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Experian** | Software Development Engineer for Test | Hyderabad, India | On-site | All levels | 🆕 3h | [Apply](https://jobs.smartrecruiters.com/Experian/744000164753980) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Okta** | Staff Software Engineer | Bengaluru, India | - | 5+ yrs | 🆕 3h | [Apply](https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Eurofins** | .Net Fullstack Developer | Bengaluru, KA, India | Hybrid | All levels | 🆕 4h | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164737894) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Eurofins** | Software Engineer | Bengaluru, KA, India | Hybrid | All levels | 🆕 4h | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164739880) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Bosch** | Senior Hyper Automation (RPA, AI, ML) Developer/Engineer | bangalore, India | On-site | All levels | 🆕 6h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164729109) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Cloudflare** | Network Engineer | Bengaluru, India | On-site | All levels | 🆕 6h | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Bosch** | Senior Mechanical Design Engineer - Steering Systems | coimbatore, India | On-site | All levels | 🆕 6h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164726049) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Ciena** | AI Engineer-Cyber Security Transformation | Greater Kolkata Area | Hybrid | 5+ yrs | 🆕 7h | [Apply](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **OneApp** | Security and Threat Operations Engineer | Bangalore (Hybrid) | Hybrid | 4+ yrs | 🆕 11h | [Apply](https://jobs.ashbyhq.com/oneapp/8da505c0-2d47-4168-9431-d46cbb596af8) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Bosch** | Senior Storage Engineer (NetApp Specialist) | bangalore, India | On-site | All levels | 🆕 11h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164671256) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **JPMC** | Security Engineer II | Bengaluru, Karnataka, India | - | 2+ yrs | 🆕 19h | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813175) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Okta** | Manager, Site Reliability Engineer | Bengaluru | - | 2+ yrs | 🆕 20h | [Apply](https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Capco** | Full Stack Engineer | Pune City | Hybrid | All levels | 🆕 23h | [Apply](https://job-boards.greenhouse.io/capco/jobs/8432528) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 
 ## Other Recent Software Openings (Last 14 Days)
 
 | Company | Role | Location | Mode | Level | Age | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Experian** | Senior Big Data Engineer | Hyderabad, India | On-site | All levels | 🆕 0h | [Apply](https://jobs.smartrecruiters.com/Experian/744000164776076) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Bosch** | 2026/03: HW Developer (PS-DC Projects) | bengaluru, India | On-site | All levels | 🆕 0h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164776278) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Experian** | Software Development Engineer for Test | Hyderabad, India | On-site | All levels | 🆕 2h | [Apply](https://jobs.smartrecruiters.com/Experian/744000164753980) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Okta** | Staff Software Engineer | Bengaluru, India | - | 5+ yrs | 🆕 2h | [Apply](https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **UiPath** | Principal Software Engineer | Bangalore - Engineering | On-site | 12+ yrs | 🆕 0h | [Apply](https://jobs.ashbyhq.com/uipath/7328e756-d4ca-4177-9457-1a8e6da47d68) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Experian** | Senior Big Data Engineer | Hyderabad, India | On-site | All levels | 🆕 1h | [Apply](https://jobs.smartrecruiters.com/Experian/744000164776076) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Bosch** | 2026/03: HW Developer (PS-DC Projects) | bengaluru, India | On-site | All levels | 🆕 1h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164776278) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Experian** | Software Development Engineer for Test | Hyderabad, India | On-site | All levels | 🆕 3h | [Apply](https://jobs.smartrecruiters.com/Experian/744000164753980) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Okta** | Staff Software Engineer | Bengaluru, India | - | 5+ yrs | 🆕 3h | [Apply](https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **IBM** | Applied AI Specialist-Cloud FullStack | IBMApplied AI Specialist-Cloud FullStack Bengaluru, Karnataka, India | - | All levels | New | [Apply](https://careers.ibm.com/en_US/JobDetail/139364) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Eurofins** | .Net Fullstack Developer | Bengaluru, KA, India | Hybrid | All levels | 🆕 3h | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164737894) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Eurofins** | Software Engineer | Bengaluru, KA, India | Hybrid | All levels | 🆕 3h | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164739880) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Eurofins** | .Net Fullstack Developer | Bengaluru, KA, India | Hybrid | All levels | 🆕 4h | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164737894) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Eurofins** | Software Engineer | Bengaluru, KA, India | Hybrid | All levels | 🆕 4h | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164739880) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **Arrive** | Data Scientist | ArriveData ScientistBengaluru, Karnataka, India | - | All levels | New | [Apply](https://jobs.ashbyhq.com/arrive/c1f0187e-b09e-4a80-ab4a-16f6d29790ae) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Bosch** | Senior Hyper Automation (RPA, AI, ML) Developer/Engineer | bangalore, India | On-site | All levels | 🆕 5h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164729109) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Cloudflare** | Network Engineer | Bengaluru, India | On-site | All levels | 🆕 5h | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Bosch** | Senior Mechanical Design Engineer - Steering Systems | coimbatore, India | On-site | All levels | 🆕 5h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164726049) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Ciena** | AI Engineer-Cyber Security Transformation | Greater Kolkata Area | Hybrid | 5+ yrs | 🆕 6h | [Apply](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **OneApp** | Security and Threat Operations Engineer | Bangalore (Hybrid) | Hybrid | 4+ yrs | 🆕 10h | [Apply](https://jobs.ashbyhq.com/oneapp/8da505c0-2d47-4168-9431-d46cbb596af8) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Bosch** | Senior Storage Engineer (NetApp Specialist) | bangalore, India | On-site | All levels | 🆕 10h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164671256) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **JPMC** | Security Engineer II | Bengaluru, Karnataka, India | - | 2+ yrs | 🆕 18h | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813175) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Okta** | Manager, Site Reliability Engineer | Bengaluru | - | 2+ yrs | 🆕 19h | [Apply](https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Capco** | Full Stack Engineer | Pune City | Hybrid | All levels | 🆕 22h | [Apply](https://job-boards.greenhouse.io/capco/jobs/8432528) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Entrata** | Software Engineer - (PHP, Node.js & React) | Pune Division | Hybrid | 2+ yrs | 🆕 23h | [Apply](https://jobs.lever.co/entrata/7e3697a5-4ed7-4f19-a73c-ee3637adee91) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Bosch** | Senior Hyper Automation (RPA, AI, ML) Developer/Engineer | bangalore, India | On-site | All levels | 🆕 6h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164729109) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Cloudflare** | Network Engineer | Bengaluru, India | On-site | All levels | 🆕 6h | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Bosch** | Senior Mechanical Design Engineer - Steering Systems | coimbatore, India | On-site | All levels | 🆕 6h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164726049) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Ciena** | AI Engineer-Cyber Security Transformation | Greater Kolkata Area | Hybrid | 5+ yrs | 🆕 7h | [Apply](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **OneApp** | Security and Threat Operations Engineer | Bangalore (Hybrid) | Hybrid | 4+ yrs | 🆕 11h | [Apply](https://jobs.ashbyhq.com/oneapp/8da505c0-2d47-4168-9431-d46cbb596af8) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Bosch** | Senior Storage Engineer (NetApp Specialist) | bangalore, India | On-site | All levels | 🆕 11h | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164671256) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **JPMC** | Security Engineer II | Bengaluru, Karnataka, India | - | 2+ yrs | 🆕 19h | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813175) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Okta** | Manager, Site Reliability Engineer | Bengaluru | - | 2+ yrs | 🆕 20h | [Apply](https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Capco** | Full Stack Engineer | Pune City | Hybrid | All levels | 🆕 23h | [Apply](https://job-boards.greenhouse.io/capco/jobs/8432528) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Entrata** | Software Engineer - (PHP, Node.js & React) | Pune Division | Hybrid | 2+ yrs | 1d | [Apply](https://jobs.lever.co/entrata/7e3697a5-4ed7-4f19-a73c-ee3637adee91) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **ServiceNow** | Senior Workday Integration Developer | Hyderabad, Telangana, India | Hybrid | All levels | 1d | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000164530265) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **Silicon Labs** | Engineer I - Product & System Apps | Hyderabad | On-site | 2+ yrs | 1d | [Apply](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Hyderabad/Engineer-I---Product---System-Apps_21234) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **Atlys** | Backend Engineer | Delhi | On-site | 3+ yrs | 1d | [Apply](https://jobs.ashbyhq.com/atlys/a2158e46-0991-4235-aeec-758b1832c5fb) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
@@ -114,7 +115,7 @@ Daily verified full-time software openings in India with direct employer applica
 | **IBM** | Software Engineer - Data & AI Products | Bengaluru | Hybrid | All levels | 1d | [Apply](https://ibmglobal.avature.net/en_US/JobDetail/139590) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **Adyen** | Software Engineer (Java) - Authentication & Tokenization | Bengaluru | On-site | 3+ yrs | 1d | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8111699) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **Allica Bank** | Senior Platform Engineer | Delhi | Hybrid | All levels | 1d | [Apply](https://jobs.ashbyhq.com/allica-bank/d7fb8271-326a-48cc-9485-08d512d13dc4) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Capco** | DevOps Full Stack Developer | Bengaluru | Hybrid | 7+ yrs | 1d | [Apply](https://job-boards.greenhouse.io/capco/jobs/8428752) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
+| **Capco** | DevOps Full Stack Developer | Bengaluru | Hybrid | 7+ yrs | 2d | [Apply](https://job-boards.greenhouse.io/capco/jobs/8428752) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **A.P. Moller - Maersk** | Software Engineer | Bengaluru | On-site | 4+ yrs | 2d | [Apply](https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/India-Bengaluru-560064/Software-Engineer_R200860) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **Eurofins** | Senior Software Engineer | Bengaluru, KA, India | Hybrid | All levels | 2d | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164276889) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **JioStar** | Software Development Engineer II | Greater Bengaluru Area | On-site | 2+ yrs | 2d | [Apply](https://jiostar.wd102.myworkdayjobs.com/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II_JR12637) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
@@ -152,9 +153,8 @@ Daily verified full-time software openings in India with direct employer applica
 | **Mouser** | UV Developer | Bengaluru, Karnataka, India | - | All levels | New | [Apply](https://eabw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31496) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **Bosch** | Lead Hardware Design Engineer for Comfort Actuator Product | bangalore, India | On-site | All levels | 5d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163963348) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 | **Bosch** | Embedded SW Developer | bangalore, India | On-site | All levels | 5d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163963208) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
-| **Bosch** | Generative AI & Agent Systems Engineer | bangalore, India | On-site | All levels | 5d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163963058) · [⚡ Auto-fill](https://www.aupply.com/autofill) |
 
-_Showing the 80 newest verified roles of 191. See the full searchable list on [Aupply Jobs](https://www.aupply.com/jobs)._
+_Showing the 80 newest verified roles of 192. See the full searchable list on [Aupply Jobs](https://www.aupply.com/jobs)._
 
 ## Inclusion & Freshness Policy
 
