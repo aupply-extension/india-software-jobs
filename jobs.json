@@ -1,162 +1,96 @@
 {
   "market": "IN",
   "source": "https://www.aupply.com/jobs/india",
-  "snapshot_at": "2026-12-18T04:07:00.117+00:00",
-  "count": 331,
+  "snapshot_at": "2026-12-19T04:07:00.569+00:00",
+  "count": 334,
   "jobs": [
     {
-      "company": "Eurofins",
-      "title": "Azure SRE Lead",
+      "company": "Bosch",
+      "title": "Product Certification Engineer – Power tools",
+      "location": "Chennai, India",
+      "work_mode": "onsite",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-18T11:27:45.942+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167862639"
+    },
+    {
+      "company": "Swiggy",
+      "title": "Applied Scientist II",
       "location": "Bengaluru, KA, India",
       "work_mode": "hybrid",
       "experience": "All levels",
       "new_grad": false,
-      "posted_at": "2026-12-17T18:07:50.147+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167736639"
+      "posted_at": "2026-12-18T11:20:48.049+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001662737"
     },
     {
       "company": "Eurofins",
-      "title": "Azure DevOps Architect",
+      "title": "Principal Software Engineer",
       "location": "Bengaluru, KA, India",
       "work_mode": "hybrid",
       "experience": "All levels",
       "new_grad": false,
-      "posted_at": "2026-12-17T18:06:27.209+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167736220"
+      "posted_at": "2026-12-18T08:43:05.362+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167827650"
     },
     {
-      "company": "Magna International",
-      "title": "Engineer",
-      "location": "Bengaluru",
+      "company": "Avery Dennison",
+      "title": "Plant Quality Engineer",
+      "location": "Pune, Maharasthra, India",
       "work_mode": "onsite",
-      "experience": "All levels",
+      "experience": "Freshers / 0 yrs",
       "new_grad": false,
-      "posted_at": "2026-12-17T14:00:00+00:00",
-      "last_verified_at": "2026-12-17T16:51:13.133+00:00",
-      "apply_url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Bangalore-IN/XMLNAME--Engineer_R00245914"
-    },
-    {
-      "company": "Philips",
-      "title": "Systems Engineer",
-      "location": "Pune Division",
-      "work_mode": null,
-      "experience": "6+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-17T12:00:00+00:00",
-      "last_verified_at": "2026-12-17T17:36:12.138+00:00",
-      "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Systems-Engineer_596360"
-    },
-    {
-      "company": "Zillow",
-      "title": "Software Development Engineer",
-      "location": "Bengaluru",
-      "work_mode": "onsite",
-      "experience": "4+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-17T11:21:00+00:00",
-      "last_verified_at": "2026-12-17T11:52:33.278+00:00",
-      "apply_url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Bengaluru/Software-Development-Engineer_P750928-1"
+      "posted_at": "2026-12-18T06:19:40.157+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000167809799"
     },
     {
       "company": "Bosch",
-      "title": "2026/03: HW Developer (PS-DC Projects)",
+      "title": "ServiceNow AI Developer",
       "location": "bengaluru, India",
       "work_mode": "onsite",
       "experience": "All levels",
       "new_grad": false,
-      "posted_at": "2026-12-17T11:20:01.953+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167649028"
-    },
-    {
-      "company": "6sense",
-      "title": "Full-Stack Engineer III",
-      "location": "Bengaluru, Karnataka, India",
-      "work_mode": null,
-      "experience": "4+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-17T10:54:39+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://boards.greenhouse.io/6sense/jobs/8473291?gh_jid=8473291"
-    },
-    {
-      "company": "Zscaler",
-      "title": "Sr. Staff Site Reliability Engineer (SRE / Dev-Python)",
-      "location": "Bangalore, IND",
-      "work_mode": null,
-      "experience": "7+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-17T10:26:16+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5318468007"
-    },
-    {
-      "company": "MetLife",
-      "title": "Associate Software Dev Engineer",
-      "location": "Hyderabad",
-      "work_mode": "hybrid",
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-17T10:00:00+00:00",
-      "last_verified_at": "2026-12-17T13:24:08.061+00:00",
-      "apply_url": "https://metlife.avature.net/en_US/JobDetail/22146"
-    },
-    {
-      "company": "New Relic",
-      "title": "Principal Software Engineer 1",
-      "location": "Hyderabad, India",
-      "work_mode": null,
-      "experience": "10+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-17T09:21:49+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5506207008"
+      "posted_at": "2026-12-18T06:02:14.801+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167808616"
     },
     {
       "company": "Bosch",
-      "title": "Senior EMC Design Engineer (MS/ENX)",
-      "location": "coimbatore, India",
+      "title": "ServiceNow Developer – IT Operations Management (ITOM)",
+      "location": "bengaluru, India",
       "work_mode": "onsite",
       "experience": "All levels",
       "new_grad": false,
-      "posted_at": "2026-12-17T08:12:09.697+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167607560"
+      "posted_at": "2026-12-18T05:59:52.107+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807859"
     },
     {
-      "company": "Eurofins",
-      "title": "Principal Software engineer",
-      "location": "Bengaluru, KA, India",
-      "work_mode": "hybrid",
+      "company": "Bosch",
+      "title": "ServiceNow Developer – Hardware Asset Management (HAM)",
+      "location": "bengaluru, India",
+      "work_mode": "onsite",
       "experience": "All levels",
       "new_grad": false,
-      "posted_at": "2026-12-17T07:28:00.913+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167601640"
+      "posted_at": "2026-12-18T05:58:40.331+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807799"
     },
     {
-      "company": "Grab",
-      "title": "Senior Software Engineer, Backend",
-      "location": "Bangalore, India",
+      "company": "LE008 Duck Creek Technologies India LLP",
+      "title": "Associate Software Engineer",
+      "location": "Bengaluru, India",
       "work_mode": "hybrid",
-      "experience": "All levels",
+      "experience": "Freshers / 0 yrs",
       "new_grad": false,
-      "posted_at": "2026-12-17T07:14:55.22+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/Grab/744000167600669"
-    },
-    {
-      "company": "InMobi",
-      "title": "SDE IV - Engineering",
-      "location": "Lucknow",
-      "work_mode": null,
-      "experience": "7+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-17T04:26:25+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/7270099"
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "last_verified_at": "2026-12-18T09:01:22.4875+00:00",
+      "apply_url": "https://duckcreek.wd1.myworkdayjobs.com/en-US/duckcreekcareers/job/Associate-Software-Engineer_REQID55234-1"
     },
     {
       "company": "LE008 Duck Creek Technologies India LLP",
@@ -199,7 +133,7 @@
       "experience": "Freshers / 0 yrs",
       "new_grad": false,
       "posted_at": "2026-12-15T00:00:00+00:00",
-      "last_verified_at": "2026-12-17T13:50:05.167635+00:00",
+      "last_verified_at": "2026-12-18T09:58:02.203516+00:00",
       "apply_url": "https://ats.rippling.com/mykaarma/jobs/854ee9f5-885b-4c76-8e6f-0330a11cdc54"
     },
     {
@@ -478,17 +412,6 @@
       "apply_url": "https://careers.oracle.com/en/sites/jobsearch/job/352946"
     },
     {
-      "company": "PayPal",
-      "title": "Machine Learning Engineer, Fraud (Crypto & Debit Card)",
-      "location": "Bengaluru, Karnataka, India",
-      "work_mode": "hybrid",
-      "experience": "Freshers / 0 yrs",
-      "new_grad": false,
-      "posted_at": null,
-      "last_verified_at": "2026-12-04T07:37:17.641604+00:00",
-      "apply_url": "https://paypal.eightfold.ai/careers/job/274923516746"
-    },
-    {
       "company": "Bosch",
       "title": "Developer : C++/ADAS",
       "location": "bangalore, India",
@@ -496,7 +419,7 @@
       "experience": "Freshers / 0 yrs",
       "new_grad": false,
       "posted_at": "2026-12-03T09:24:28.133+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164988028"
     },
     {
@@ -566,6 +489,259 @@
       "apply_url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5"
     },
     {
+      "company": "Oracle",
+      "title": "Forward Deployed Engineer 2",
+      "location": "HYDERABAD, TELANGANA, India",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-18T02:29:44+00:00",
+      "last_verified_at": "2026-12-18T09:49:09.626408+00:00",
+      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354710"
+    },
+    {
+      "company": "Oracle",
+      "title": "Forward Deployed Engineer 2",
+      "location": "HYDERABAD, TELANGANA, India",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-18T02:23:30+00:00",
+      "last_verified_at": "2026-12-18T10:56:20.708027+00:00",
+      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354709"
+    },
+    {
+      "company": "MSD Hyderabad Global Capabilities Center India Private Limited",
+      "title": "Associate Specialist, AI Engineer Agentic Products-FDE",
+      "location": "IND - Telangana - Hyderabad (Hitec City Raidurg), India",
+      "work_mode": "remote",
+      "experience": "2+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "last_verified_at": "2026-12-18T12:04:25.715813+00:00",
+      "apply_url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Associate-Specialist--AI-Engineer-Agentic-Products-FDE_R430226"
+    },
+    {
+      "company": "OnTrac AI",
+      "title": "Full Stack Developer",
+      "location": "Chennai",
+      "work_mode": "remote",
+      "experience": "10+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T21:00:00+00:00",
+      "last_verified_at": "2026-12-18T09:48:04.735+00:00",
+      "apply_url": "https://ats.rippling.com/ontrac-ai/jobs/1978eb2b-d722-4ada-b9ec-cbf86847ddda"
+    },
+    {
+      "company": "Eurofins",
+      "title": "Azure SRE Lead",
+      "location": "Bengaluru, KA, India",
+      "work_mode": "hybrid",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-17T18:07:50.147+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167736639"
+    },
+    {
+      "company": "Eurofins",
+      "title": "Azure DevOps Architect",
+      "location": "Bengaluru, KA, India",
+      "work_mode": "hybrid",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-17T18:06:27.209+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167736220"
+    },
+    {
+      "company": "American Express",
+      "title": "AI Engineer I",
+      "location": "Bengaluru, KA, India",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-17T15:43:34+00:00",
+      "last_verified_at": "2026-12-18T06:03:08.630975+00:00",
+      "apply_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017692"
+    },
+    {
+      "company": "Magna International",
+      "title": "Engineer",
+      "location": "Bengaluru",
+      "work_mode": "onsite",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-17T14:00:00+00:00",
+      "last_verified_at": "2026-12-17T16:51:13.133+00:00",
+      "apply_url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Bangalore-IN/XMLNAME--Engineer_R00245914"
+    },
+    {
+      "company": "Philips",
+      "title": "Systems Engineer",
+      "location": "Pune Division",
+      "work_mode": null,
+      "experience": "6+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T12:00:00+00:00",
+      "last_verified_at": "2026-12-17T17:36:12.138+00:00",
+      "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Systems-Engineer_596360"
+    },
+    {
+      "company": "Zillow",
+      "title": "Software Development Engineer",
+      "location": "Bengaluru",
+      "work_mode": "onsite",
+      "experience": "4+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T11:21:00+00:00",
+      "last_verified_at": "2026-12-17T11:52:33.278+00:00",
+      "apply_url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Bengaluru/Software-Development-Engineer_P750928-1"
+    },
+    {
+      "company": "WisdomAI",
+      "title": "Software Engineer, Platforms",
+      "location": "Bengaluru",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-17T11:00:00+00:00",
+      "last_verified_at": "2026-12-18T10:06:10.771363+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/Wisdom-AI/c785bc4d-ed02-4b59-88f1-44db0e151f46"
+    },
+    {
+      "company": "6sense",
+      "title": "Full-Stack Engineer III",
+      "location": "Bengaluru, Karnataka, India",
+      "work_mode": null,
+      "experience": "4+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T10:54:39+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://boards.greenhouse.io/6sense/jobs/8473291?gh_jid=8473291"
+    },
+    {
+      "company": "Playpower Labs",
+      "title": "Backend Software Engineer",
+      "location": "India",
+      "work_mode": "remote",
+      "experience": "2+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T10:31:00+00:00",
+      "last_verified_at": "2026-12-18T10:06:10.771363+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/playpowerlabs/2d4eb20a-ab12-488e-bbdc-e0e2a49850a5"
+    },
+    {
+      "company": "Zscaler",
+      "title": "Sr. Staff Site Reliability Engineer (SRE / Dev-Python)",
+      "location": "Bangalore, IND",
+      "work_mode": null,
+      "experience": "7+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T10:26:16+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5318468007"
+    },
+    {
+      "company": "MetLife",
+      "title": "Associate Software Dev Engineer",
+      "location": "Hyderabad",
+      "work_mode": "hybrid",
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T10:00:00+00:00",
+      "last_verified_at": "2026-12-17T13:24:08.061+00:00",
+      "apply_url": "https://metlife.avature.net/en_US/JobDetail/22146"
+    },
+    {
+      "company": "New Relic",
+      "title": "Principal Software Engineer 1",
+      "location": "Hyderabad, India",
+      "work_mode": null,
+      "experience": "10+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T09:21:49+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5506207008"
+    },
+    {
+      "company": "Bosch",
+      "title": "Senior EMC Design Engineer (MS/ENX)",
+      "location": "coimbatore, India",
+      "work_mode": "onsite",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-17T08:12:09.697+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167607560"
+    },
+    {
+      "company": "Grab",
+      "title": "Senior Software Engineer, Backend",
+      "location": "Bangalore, India",
+      "work_mode": "hybrid",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-17T07:14:55.22+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/Grab/744000167600669"
+    },
+    {
+      "company": "InMobi",
+      "title": "SDE IV - Engineering",
+      "location": "Lucknow",
+      "work_mode": null,
+      "experience": "7+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T04:26:25+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/7270099"
+    },
+    {
+      "company": "PTC Software (India) Private Limited",
+      "title": "Software Engineer - Python",
+      "location": "IND-Pune, PO, India",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "last_verified_at": "2026-12-18T09:11:26.828319+00:00",
+      "apply_url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Pune-India/Software-Engineer---Python_JR113284"
+    },
+    {
+      "company": "Smallest",
+      "title": "Backend Engineer - Payments",
+      "location": "Bangalore , Karnataka, India",
+      "work_mode": null,
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "last_verified_at": "2026-12-18T08:52:13.354935+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c"
+    },
+    {
+      "company": "MSD Hyderabad Global Capabilities Center India Private Limited",
+      "title": "Associate Specialist, Data Science - AI Engineer, Agentic Products - FDE",
+      "location": "IND - Telangana - Hyderabad (Hitec City Raidurg), India",
+      "work_mode": "remote",
+      "experience": "2+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "last_verified_at": "2026-12-18T08:52:06.711126+00:00",
+      "apply_url": "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Associate-Specialist--Data-Science---AI-Engineer--Agentic-Products---FDE_R428022-1"
+    },
+    {
+      "company": "Quantiphi Analytics Solutions Private Limited",
+      "title": "Associate Architect - Machine Learning Engineer",
+      "location": "IN KA Bengaluru, India",
+      "work_mode": null,
+      "experience": "6+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "last_verified_at": "2026-12-18T04:33:27.174108+00:00",
+      "apply_url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi/job/IN-KA-Bengaluru/Associate-Architect---Machine-Learning-Engineer_JR12371"
+    },
+    {
       "company": "PTC Software (India) Private Limited",
       "title": "Software Engineer - Python",
       "location": "IND-Pune, PO, India",
@@ -584,7 +760,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-16T18:18:07.863+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167500329"
     },
     {
@@ -595,7 +771,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-16T18:17:45.405+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167498851"
     },
     {
@@ -606,7 +782,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-16T18:17:19.227+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167500069"
     },
     {
@@ -619,17 +795,6 @@
       "posted_at": "2026-12-16T16:00:00+00:00",
       "last_verified_at": "2026-12-16T18:34:43.009+00:00",
       "apply_url": "https://iablcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/415"
-    },
-    {
-      "company": "Bosch",
-      "title": "Mech Design Engineer (Specialist)- Machine Building, Station Design & Industrial Conveyors",
-      "location": "bengaluru, India",
-      "work_mode": "onsite",
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-16T13:50:42.732+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167435188"
     },
     {
       "company": "Credit Saison India",
@@ -650,7 +815,7 @@
       "experience": "3+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-16T12:00:00+00:00",
-      "last_verified_at": "2026-12-17T11:06:04.256764+00:00",
+      "last_verified_at": "2026-12-18T09:36:08.477682+00:00",
       "apply_url": "https://ringcentral.wd1.myworkdayjobs.com/en-US/RingCentral_Careers/job/Bangalore%2C-India/Agentic-Systems-Engineer_R078857"
     },
     {
@@ -661,7 +826,7 @@
       "experience": "10+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-16T11:35:11.74+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.ashbyhq.com/snowflake/ed2af114-3dd7-4f9d-8c26-24dd4b26a754"
     },
     {
@@ -672,7 +837,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-16T11:03:15.793+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167407464"
     },
     {
@@ -687,17 +852,6 @@
       "apply_url": "https://boards.eu.greenhouse.io/nice/jobs/5078898101"
     },
     {
-      "company": "Snowflake",
-      "title": "Senior Cloud Infrastructure Engineer",
-      "location": "IN-Pune",
-      "work_mode": "onsite",
-      "experience": "6+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-16T09:18:24.359+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://jobs.ashbyhq.com/snowflake/4458a3a8-1ccf-49a4-8887-cebd537151ec"
-    },
-    {
       "company": "Grab",
       "title": "Lead Software Engineer, Backend",
       "location": "Bangalore, India",
@@ -705,7 +859,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-16T06:57:09.19+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Grab/744000167365872"
     },
     {
@@ -716,7 +870,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-16T05:59:48.462+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001654599"
     },
     {
@@ -727,7 +881,7 @@
       "experience": "7+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-16T05:56:54+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.okta.com/company/careers/job-listing?gh_jid=8022950"
     },
     {
@@ -738,7 +892,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-16T04:59:46.047+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167359649"
     },
     {
@@ -749,7 +903,7 @@
       "experience": "8+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-16T03:49:41+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.okta.com/company/careers/job-listing?gh_jid=8487643"
     },
     {
@@ -804,19 +958,8 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-15T13:37:39+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005"
-    },
-    {
-      "company": "American Express",
-      "title": "AI Engineer II",
-      "location": "Gurugram",
-      "work_mode": "hybrid",
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-15T12:00:00+00:00",
-      "last_verified_at": "2026-12-15T15:15:54.321+00:00",
-      "apply_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/26017802"
     },
     {
       "company": "Xylem",
@@ -826,7 +969,7 @@
       "experience": "4+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-15T12:00:00+00:00",
-      "last_verified_at": "2026-12-17T11:52:21.665218+00:00",
+      "last_verified_at": "2026-12-18T10:03:42.107018+00:00",
       "apply_url": "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Vadodara-73-East-Ave/AI-Full-Stack-Engineer_R51882-1"
     },
     {
@@ -837,7 +980,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T11:39:25.575+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167187116"
     },
     {
@@ -848,7 +991,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T11:39:21.15+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167191448"
     },
     {
@@ -859,7 +1002,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T11:38:29.882+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167185446"
     },
     {
@@ -881,7 +1024,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T10:19:49.687+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167124319"
     },
     {
@@ -892,7 +1035,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T09:47:38.822+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167117062"
     },
     {
@@ -903,7 +1046,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T09:46:51.328+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167116495"
     },
     {
@@ -914,7 +1057,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T08:16:56+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://job-boards.greenhouse.io/truveta/jobs/6292912004"
     },
     {
@@ -925,7 +1068,7 @@
       "experience": "3+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-15T08:00:00+00:00",
-      "last_verified_at": "2026-12-17T11:07:48.526815+00:00",
+      "last_verified_at": "2026-12-18T10:06:10.771363+00:00",
       "apply_url": "https://job-boards.greenhouse.io/doordashindia/jobs/8411698"
     },
     {
@@ -936,7 +1079,7 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-15T07:28:26+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8484392"
     },
     {
@@ -947,7 +1090,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T07:20:52+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.highradius.com/about/careers-list?gh_jid=8026167003"
     },
     {
@@ -958,8 +1101,19 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T07:15:28.645+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167095498"
+    },
+    {
+      "company": "LiveRamp",
+      "title": "Software Development Engineer (Backend)",
+      "location": "Hyderabad",
+      "work_mode": "hybrid",
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-15T07:00:00+00:00",
+      "last_verified_at": "2026-12-18T10:03:14.711+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/liveramp-inc/8fc28bf6-d28e-4388-979b-e1a1992dc793"
     },
     {
       "company": "Bosch",
@@ -969,8 +1123,19 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T06:18:12.225+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167091548"
+    },
+    {
+      "company": "American Express",
+      "title": "AI Engineer II",
+      "location": "Bengaluru, KA, India",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-15T06:16:31+00:00",
+      "last_verified_at": "2026-12-18T16:37:32.46032+00:00",
+      "apply_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017802"
     },
     {
       "company": "Bosch",
@@ -980,7 +1145,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T06:11:57.713+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090534"
     },
     {
@@ -991,7 +1156,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T06:02:36.611+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090678"
     },
     {
@@ -1002,7 +1167,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T05:59:07.159+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167088911"
     },
     {
@@ -1013,7 +1178,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T05:47:55.884+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167088918"
     },
     {
@@ -1024,7 +1189,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T05:15:17.926+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086497"
     },
     {
@@ -1035,7 +1200,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T04:55:18.037+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086098"
     },
     {
@@ -1046,7 +1211,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-15T04:19:07.295+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167084089"
     },
     {
@@ -1112,7 +1277,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-14T12:38:02.176+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166937879"
     },
     {
@@ -1134,7 +1299,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-14T11:08:00.325+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166922798"
     },
     {
@@ -1156,7 +1321,7 @@
       "experience": "7+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-14T10:16:57+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.okta.com/company/careers/job-listing?gh_jid=8484344"
     },
     {
@@ -1167,7 +1332,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-14T10:15:56.369+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166913364"
     },
     {
@@ -1178,7 +1343,7 @@
       "experience": "7+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-14T10:12:50+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.okta.com/company/careers/job-listing?gh_jid=8484371"
     },
     {
@@ -1189,7 +1354,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-14T08:56:17.992+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.ashbyhq.com/allica-bank/7137f558-669d-4a18-9f00-4338ef7f8b6e"
     },
     {
@@ -1321,7 +1486,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-13T19:06:13.736+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990"
     },
     {
@@ -1332,7 +1497,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-13T18:57:31.509+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829588"
     },
     {
@@ -1343,7 +1508,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-13T18:56:35.355+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829548"
     },
     {
@@ -1354,7 +1519,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-13T16:44:27.055+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000166827009"
     },
     {
@@ -1365,7 +1530,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-13T16:43:44.989+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000166826869"
     },
     {
@@ -1574,7 +1739,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-11T13:14:21.455+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166652948"
     },
     {
@@ -1596,7 +1761,7 @@
       "experience": "4+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-11T12:45:00+00:00",
-      "last_verified_at": "2026-12-17T11:39:56.272445+00:00",
+      "last_verified_at": "2026-12-18T10:06:10.771363+00:00",
       "apply_url": "https://web.wd1.myworkdayjobs.com/ExternalCareerSite/job/Mumbai-India/Full-Stack-Engineer_R15506"
     },
     {
@@ -1618,7 +1783,7 @@
       "experience": "4+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-11T12:00:00+00:00",
-      "last_verified_at": "2026-12-15T18:24:49.767291+00:00",
+      "last_verified_at": "2026-12-18T10:06:10.771363+00:00",
       "apply_url": "https://boards.greenhouse.io/embed/job_app"
     },
     {
@@ -1629,7 +1794,7 @@
       "experience": "2+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-11T11:26:00+00:00",
-      "last_verified_at": "2026-12-16T19:06:44.46678+00:00",
+      "last_verified_at": "2026-12-18T09:36:08.477682+00:00",
       "apply_url": "https://www.avoca.ai/careers?ashby_jid=ec05c135-ab26-437a-8fe9-f7a5c4da08e5"
     },
     {
@@ -1684,7 +1849,7 @@
       "experience": "8+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-11T08:38:52+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.okta.com/company/careers/job-listing?gh_jid=8472498"
     },
     {
@@ -1695,7 +1860,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-11T05:16:32+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002"
     },
     {
@@ -1706,19 +1871,8 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-11T05:16:28+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002"
-    },
-    {
-      "company": "Playpower Labs",
-      "title": "Backend Software Engineer",
-      "location": "India",
-      "work_mode": "remote",
-      "experience": "2+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-11T00:00:00+00:00",
-      "last_verified_at": "2026-12-17T14:45:36.295603+00:00",
-      "apply_url": "https://jobs.ashbyhq.com/playpowerlabs/2d4eb20a-ab12-488e-bbdc-e0e2a49850a5"
     },
     {
       "company": "Weekday AI",
@@ -1805,19 +1959,8 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-10T14:42:00.523+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166462418"
-    },
-    {
-      "company": "Bosch",
-      "title": "Senior Hardware Design Engineer for Consumer Electronics",
-      "location": "bengaluru, India",
-      "work_mode": "onsite",
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-10T13:54:54.493+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166450636"
     },
     {
       "company": "Bosch",
@@ -1827,7 +1970,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-10T13:42:10.415+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166449174"
     },
     {
@@ -1838,7 +1981,7 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-10T13:02:33+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://job-boards.greenhouse.io/deepintent/jobs/6285123004"
     },
     {
@@ -1871,7 +2014,7 @@
       "experience": "8+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-10T09:19:17.219+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.ashbyhq.com/snowflake/96d20061-a887-44a4-87e7-1a033e68f2ff"
     },
     {
@@ -1882,7 +2025,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-10T08:47:03.292+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166395799"
     },
     {
@@ -1893,7 +2036,7 @@
       "experience": "6+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-10T05:41:14+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.druva.com/why-druva/explore/careers/jobs/7775798002?gh_jid=7775798002"
     },
     {
@@ -2069,7 +2212,7 @@
       "experience": "12+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-09T19:20:36+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.okta.com/company/careers/job-listing?gh_jid=8469682"
     },
     {
@@ -2102,7 +2245,7 @@
       "experience": "3+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-09T14:44:14+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.mongodb.com/careers/job?gh_jid=8415284"
     },
     {
@@ -2168,7 +2311,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-09T11:58:17.696+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166211209"
     },
     {
@@ -2179,7 +2322,7 @@
       "experience": "5+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-09T11:57:38+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.okta.com/company/careers/job-listing?gh_jid=8443723"
     },
     {
@@ -2190,7 +2333,7 @@
       "experience": "8+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-09T11:51:54+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.okta.com/company/careers/job-listing?gh_jid=8443645"
     },
     {
@@ -2234,8 +2377,19 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-09T04:36:23.212+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166122818"
+    },
+    {
+      "company": "IND002 Thomson Reuters International Services Private Limited",
+      "title": "Software Engineer",
+      "location": "India, Bengaluru, Karnataka, India",
+      "work_mode": "remote",
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-09T00:00:00+00:00",
+      "last_verified_at": "2026-12-18T11:27:35.972284+00:00",
+      "apply_url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/India-Bengaluru-Karnataka/Software-Engineer_JREQ204702"
     },
     {
       "company": "Weekday AI",
@@ -2454,7 +2608,7 @@
       "experience": "6+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-08T13:44:08+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.mongodb.com/careers/job?gh_jid=8415246"
     },
     {
@@ -2476,7 +2630,7 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-08T11:21:57.103+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165957980"
     },
     {
@@ -2542,7 +2696,7 @@
       "experience": "6+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-08T08:46:50+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://www.okta.com/company/careers/job-listing?gh_jid=8450541"
     },
     {
@@ -2575,14 +2729,14 @@
       "experience": "All levels",
       "new_grad": false,
       "posted_at": "2026-12-08T03:04:21.923+00:00",
-      "last_verified_at": "2026-12-18T04:07:00.117+00:00",
+      "last_verified_at": "2026-12-19T04:07:00.569+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165900418"
     },
     {
       "company": "BreachLock",
       "title": "Site Reliability Engineer - Product Support",
       "location": "Pune, Maharashtra, India",
-      "work_mode": null,
+      "work_mode": "onsite",
       "experience": "2+ yrs",
       "new_grad": false,
       "posted_at": "2026-12-08T00:00:00+00:00",
@@ -2599,160 +2753,6 @@
       "posted_at": "2026-12-08T00:00:00+00:00",
       "last_verified_at": "2026-12-15T05:14:33.758057+00:00",
       "apply_url": "https://apply.workable.com/j/6A435DB8CE"
-    },
-    {
-      "company": "Weekday AI",
-      "title": "Data Engineer - Freelancer",
-      "location": "Gurugram, Haryana, India",
-      "work_mode": null,
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-15T05:09:26.415526+00:00",
-      "apply_url": "https://apply.workable.com/j/956FADB2E5"
-    },
-    {
-      "company": "Baker Tilly One - India LLP",
-      "title": "Associate Product Engineer",
-      "location": "IND KA Bangalore - Cherry Hills, India",
-      "work_mode": null,
-      "experience": "2+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-14T19:19:28.373069+00:00",
-      "apply_url": "https://bakertilly.wd5.myworkdayjobs.com/en-US/BTCareers/job/IND-KA-Bangalore---Cherry-Hills/Associate-Product-Engineer_JR109279-1"
-    },
-    {
-      "company": "JioStar",
-      "title": "Software Development Engineer II, Fullstack - GenAI",
-      "location": "Greater Bengaluru Area",
-      "work_mode": "onsite",
-      "experience": "2+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-14T06:22:56.319323+00:00",
-      "apply_url": "https://jiostar.wd102.myworkdayjobs.com/JioStar/job/Bengaluru--We-Work/Software-Development-Engineer-II--Fullstack---GenAI_JR12682"
-    },
-    {
-      "company": "Vanguard India",
-      "title": "Application Engineer - II",
-      "location": "Hyderabad",
-      "work_mode": "hybrid",
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-13T15:06:44.257053+00:00",
-      "apply_url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II_182613"
-    },
-    {
-      "company": "Vanguard India",
-      "title": "Application Engineer - II",
-      "location": "Hyderabad",
-      "work_mode": "hybrid",
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-13T15:10:15.149+00:00",
-      "apply_url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II_182610"
-    },
-    {
-      "company": "Chegg India",
-      "title": "Software Engineer II",
-      "location": "Delhi",
-      "work_mode": "onsite",
-      "experience": "4+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-14T05:08:01.688704+00:00",
-      "apply_url": "https://osv-chegg.wd5.myworkdayjobs.com/Chegg/job/Jasola-New-Delhi/Software-Engineer-II_R5417-1"
-    },
-    {
-      "company": "Citi",
-      "title": "Java Fullstack with React",
-      "location": "Pune Division",
-      "work_mode": null,
-      "experience": "2+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-13T14:58:33.71887+00:00",
-      "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Java-Fullstack-with-React_26980941"
-    },
-    {
-      "company": "Telstra Global Business Services LLP.",
-      "title": "Software Engineer II",
-      "location": "Telstra ICC Bangalore, India",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-10T13:17:15.671142+00:00",
-      "apply_url": "https://telstra.wd3.myworkdayjobs.com/telstra_careers/job/Bengaluru-Karnataka/Software-Engineer-II_JR-10177639-1"
-    },
-    {
-      "company": "IND002 Thomson Reuters International Services Private Limited",
-      "title": "Software Engineer I",
-      "location": "India, Hyderabad, Telangana, India",
-      "work_mode": "hybrid",
-      "experience": "4+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-11T16:34:43.470125+00:00",
-      "apply_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Hyderabad-Telangana/Software-Engineer-I_JREQ204719"
-    },
-    {
-      "company": "SEI INDIA LLC",
-      "title": "Software Engineer",
-      "location": "IND-Hyderabad-GCC, India",
-      "work_mode": "hybrid",
-      "experience": "50+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-09T05:14:42.820691+00:00",
-      "apply_url": "https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/IND-Hyderabad-GCC/Software-Engineer_R0039272"
-    },
-    {
-      "company": "Citicorp Services India Private Limited",
-      "title": "Generative AI and Agentic AI Developer",
-      "location": "ONE QUBE, India",
-      "work_mode": "remote",
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-09T12:52:00.705463+00:00",
-      "apply_url": "https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Generative-AI-and-Agentic-AI-Developer_261010575"
-    },
-    {
-      "company": "Morgan Stanley Advantage Svcs",
-      "title": "Java Principal Software Engineer - Vice President - Software Engineering",
-      "location": "COMMERZ III, OBEROI GARDEN CITY, India",
-      "work_mode": "onsite",
-      "experience": "10+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-08T10:19:19.127617+00:00",
-      "apply_url": "https://ms.wd5.myworkdayjobs.com/External/job/Mumbai-India/Java-Principal-Software-Engineer---Vice-President---Software-Engineering_PT-JR047400-1"
-    },
-    {
-      "company": "Warner Music Group",
-      "title": "Software Engineer, Global Licensing",
-      "location": "Bengaluru",
-      "work_mode": "hybrid",
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "last_verified_at": "2026-12-13T14:53:05.779704+00:00",
-      "apply_url": "https://jobs.lever.co/wmg/23de721a-6770-4f63-8287-6b45c1719415"
-    },
-    {
-      "company": "Momentive Software",
-      "title": "Software Engineer",
-      "location": "Pune Division",
-      "work_mode": "onsite",
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-07T17:52:00+00:00",
-      "last_verified_at": "2026-12-08T06:57:15.940045+00:00",
-      "apply_url": "https://communitybrands.wd1.myworkdayjobs.com/Momentive_External_Careers/job/Pune-India/Software-Engineer_R732"
     }
   ]
 }
